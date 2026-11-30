@@ -8,4 +8,4 @@ QuantumEspressoIO = {path = ".."}
 
 [compat]
 Documenter = "1.10.2"
-OrderedCollections = "1.8.0"
+OrderedCollections = "1.8.0, 2.0"
