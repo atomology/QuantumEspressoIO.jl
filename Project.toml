@@ -1,6 +1,6 @@
 name = "QuantumEspressoIO"
 uuid = "3a638b13-24f5-41eb-8ce1-879979581471"
-version = "0.2.0"
+version = "0.2.1"
 authors = ["Aleksandr Poliukhin", "Junfeng Qiao", "Guoyuan Liu"]
 
 [workspace]
